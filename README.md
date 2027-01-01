@@ -122,9 +122,6 @@ python -m pytest -q
 
 Tests use a temporary SQLite database and mock the model call. Real model integration requires Ollama and the downloaded model.
 
-## Screenshots
-
-The included images show the running workspace and a successful Swagger CRUD request. See [screenshots/README.md](screenshots/README.md) for the remaining Linux and Ollama evidence required by the student guide.
 
 ## Troubleshooting
 
@@ -135,3 +132,9 @@ The included images show the running workspace and a successful Swagger CRUD req
 - Code changes are not visible in the service until you restart it.
 
 This project is intended for local learning. It has no authentication. Add authentication, rate limiting and TLS before exposing it to other users.
+## Website Links
+
+- [🌐 Open Website](http://127.0.0.1:8766/)
+- [📘 FastAPI Documentation](http://127.0.0.1:8766/docs)
+
+Run the API locally before opening these links.
